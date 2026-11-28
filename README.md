@@ -203,7 +203,7 @@ Screenshots will be added here to demonstrate the actual implementation and moni
 ### Infrastructure Monitoring
 
 <p align="center">
-      <img src="docs/images/infrastructure-monitoring.png" alt="Infrastructure Monitoring" width="90%" />
+      <img src="docs/images/INFR.png" alt="Infrastructure Monitoring" width="90%" />
 </p>
 
 ## 💡 Key Learning Outcomes
