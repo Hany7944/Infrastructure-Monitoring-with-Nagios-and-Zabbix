@@ -194,19 +194,17 @@ Screenshots will be added here to demonstrate the actual implementation and moni
 
 ### Zabbix Monitoring Dashboard
 
-\<p align="center">
-&#x20; \<img src="docs/images/zabbix-dashboard.png" alt="Zabbix Monitoring Dashboard" width="90%" />
-\</p>
+<p align="center">
+       <img src="img/Zabbix/1.jpeg" alt="Zabbix Monitoring Dashboard" width="90%" />
+       <img src="img/Zabbix/2.jpeg" alt="Zabbix Monitoring Dashboard" width="90%" />
+       <img src="img/Zabbix/3.jpeg" alt="Zabbix Monitoring Dashboard" width="90%" />
+</p>
 
 ### Infrastructure Monitoring
 
-\<p align="center">
-&#x20; \<img src="docs/images/infrastructure-monitoring.png" alt="Infrastructure Monitoring" width="90%" />
-\</p>
-
-> **Note:** Replace these image paths with your actual screenshots. Create a `docs/images/` directory in your repository and upload the corresponding images.
-
----
+<p align="center">
+      <img src="docs/images/infrastructure-monitoring.png" alt="Infrastructure Monitoring" width="90%" />
+</p>
 
 ## 💡 Key Learning Outcomes
 
