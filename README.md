@@ -187,7 +187,9 @@ Screenshots will be added here to demonstrate the actual implementation and moni
 ### Nagios Monitoring Dashboard
 
 \<p align="center">
-&#x20; \<img src="docs/images/nagios-dashboard.png" alt="Nagios Monitoring Dashboard" width="90%" />
+&#x20; \<img src="img/Nagios/1.jpeg" alt="Nagios Monitoring Dashboard" width="90%" />
+&#x20; \<img src="img/Nagios/2.jpeg" alt="Nagios Monitoring Dashboard" width="90%" />
+&#x20; \<img src="img/Nagios/3.jpeg" alt="Nagios Monitoring Dashboard" width="90%" />
 \</p>
 
 ### Zabbix Monitoring Dashboard
