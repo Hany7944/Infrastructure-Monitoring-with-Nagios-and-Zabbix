@@ -232,17 +232,21 @@ Through this project, I gained hands-on experience in:
 
 ---
 
-## 👨‍💻 Project Focus
+<h2 align="center">👨‍💻 Project Focus</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Infrastructure-Management-blue?style=flat-square](https://img.shields.io/badge/Infrastructure-Management-blue?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Linux-Administration-orange?style=flat-square](https://img.shields.io/badge/Linux-Administration-orange?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Shell-Scripting-green?style=flat-square](https://img.shields.io/badge/Shell-Scripting-green?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Multi--Tier-Architecture-purple?style=flat-square](https://img.shields.io/badge/Multi--Tier-Architecture-purple?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Java-Application%20Deployment-red?style=flat-square](https://img.shields.io/badge/Java-Application%20Deployment-red?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/DevOps-Engineering-blueviolet?style=flat-square](https://img.shields.io/badge/DevOps-Engineering-blueviolet?style=flat-square)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Infrastructure-Management-blue?style=flat-square" alt="Infrastructure Management"/>
+  <img src="https://img.shields.io/badge/Linux-Administration-orange?style=flat-square" alt="Linux Administration"/>
+  <img src="https://img.shields.io/badge/Shell-Scripting-green?style=flat-square" alt="Shell Scripting"/>
+  <img src="https://img.shields.io/badge/Multi--Tier-Architecture-purple?style=flat-square" alt="Multi-Tier Architecture"/>
+  <img src="https://img.shields.io/badge/Java-Application%20Deployment-red?style=flat-square" alt="Java Application Deployment"/>
+  <img src="https://img.shields.io/badge/DevOps-Engineering-blueviolet?style=flat-square" alt="DevOps Engineering"/>
+</p>
 
-\<p align="center">   \<b>From Reactive Monitoring to Proactive Infrastructure Management.\</b> \</p>
+<p align="center">
+  <b>From Reactive Monitoring to Proactive Infrastructure Management.</b>
+</p>
 
-\<p align="center">   ⭐ If you find this project useful, feel free to star the repository! \</p>
+<p align="center">
+  ⭐ If you find this project useful, feel free to star the repository!
+</p>
