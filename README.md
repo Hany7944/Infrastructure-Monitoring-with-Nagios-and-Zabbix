@@ -1,16 +1,15 @@
-# 🚀 Infrastructure Monitoring | Nagios & Zabbix
+<h1 align="center">🚀 Infrastructure Monitoring | Nagios & Zabbix</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/DevOps-Infrastructure%20Monitoring-blue?style=for-the-badge&logo=linux](https://img.shields.io/badge/DevOps-Infrastructure%20Monitoring-blue?style=for-the-badge\&logo=linux)" />
-&#x20; \<img src="[https://img.shields.io/badge/Nagios-Monitoring-000000?style=for-the-badge&logo=nagios](https://img.shields.io/badge/Nagios-Monitoring-000000?style=for-the-badge\&logo=nagios)" />
-&#x20; \<img src="[https://img.shields.io/badge/Zabbix-Monitoring-red?style=for-the-badge&logo=zabbix](https://img.shields.io/badge/Zabbix-Monitoring-red?style=for-the-badge\&logo=zabbix)" />
-&#x20; \<img src="[https://img.shields.io/badge/Linux-CentOS%20%7C%20Ubuntu-orange?style=for-the-badge&logo=linux](https://img.shields.io/badge/Linux-CentOS%20%7C%20Ubuntu-orange?style=for-the-badge\&logo=linux)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/DevOps-Infrastructure%20Monitoring-blue?style=for-the-badge&logo=linux" alt="DevOps"/>
+  <img src="https://img.shields.io/badge/Nagios-Monitoring-000000?style=for-the-badge&logo=nagios" alt="Nagios"/>
+  <img src="https://img.shields.io/badge/Zabbix-Monitoring-red?style=for-the-badge&logo=zabbix" alt="Zabbix"/>
+  <img src="https://img.shields.io/badge/Linux-CentOS%20%7C%20Ubuntu-orange?style=for-the-badge&logo=linux" alt="Linux"/>
+</p>
 
-\<p align="center">
-&#x20; \<b>Centralized Monitoring | Proactive Infrastructure Management | Multi-Tier Architecture\</b>
-\</p>
-
+<p align="center">
+  <b>Centralized Monitoring | Proactive Infrastructure Management | Multi-Tier Architecture</b>
+</p>
 ---
 
 ## 📌 Project Overview
