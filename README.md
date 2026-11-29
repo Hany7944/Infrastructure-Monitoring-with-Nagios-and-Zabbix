@@ -195,8 +195,8 @@ Screenshots will be added here to demonstrate the actual implementation and moni
 ### Zabbix Monitoring Dashboard
 
 <p align="center">
-       <img src="img/Zabbix/1.jpeg" alt="Zabbix Monitoring Dashboard" width="90%" />
-       <img src="img/Zabbix/2.jpeg" alt="Zabbix Monitoring Dashboard" width="90%" />
+       <img src="img/Zabbix/1.png" alt="Zabbix Monitoring Dashboard" width="90%" />
+       <img src="img/Zabbix/2.png" alt="Zabbix Monitoring Dashboard" width="90%" />
 </p>
 
 ### Infrastructure Monitoring
